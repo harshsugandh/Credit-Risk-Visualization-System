@@ -222,5 +222,11 @@ or install them manually:
 pip install pytest httpx
 ```
 
-
-
+Go to /test directory:
+```bash
+cd test
+```
+run pytest:
+```bash
+pytest
+```
