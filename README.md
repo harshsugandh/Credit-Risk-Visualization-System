@@ -120,9 +120,13 @@ python scripts/inspect_and_train.py
 ```
 
 ### 3. Start the backend API
-From repo root (with venv activated):
+From main directory, go to backend:
 ```bash
-uvicorn backend.main:app --reload --port 8000
+cd backend
+```
+From /backend (with venv activated):
+```bash
+uvicorn main:app --reload --port 8000
 ```
 
 Confirm:
